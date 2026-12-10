@@ -6,7 +6,7 @@ KeepRight helps you clear out your photo library one month at a time: swipe righ
 
 **Contact:** [knotto.vt@gmail.com](mailto:knotto.vt@gmail.com). Please include your iPhone model and iOS version. We usually reply within a few days.
 
-[Privacy Policy](privacy_en.md)
+[Privacy Policy](privacy.md)
 
 ## Frequently asked questions
 
@@ -44,4 +44,4 @@ The full photo is stored in iCloud. KeepRight asks iOS to download it, which nee
 
 ### Are my photos uploaded anywhere?
 
-No. Your photos and videos stay on your iPhone, and KeepRight has no servers or accounts. See the [Privacy Policy](privacy_en.md).
+No. Your photos and videos stay on your iPhone, and KeepRight has no servers or accounts. See the [Privacy Policy](privacy.md).

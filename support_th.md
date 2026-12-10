@@ -1,4 +1,4 @@
-[English](support_en.md)
+[English](support.md)
 
 # ความช่วยเหลือ KeepRight
 
