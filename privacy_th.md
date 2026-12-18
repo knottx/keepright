@@ -1,4 +1,4 @@
-[English](privacy_en.md)
+[English](privacy.md)
 
 # นโยบายความเป็นส่วนตัวของ KeepRight
 
